@@ -29,7 +29,7 @@ pub struct Geocoding {
     admin4_id: i64,
     timezone: String,
     population: i64,
-    postcodes: Vec<i32>,
+    postcodes: Vec<String>,
     country_id: i64,
     country: String,
     admin1: String,
@@ -49,7 +49,7 @@ impl Geocoding {
 }
 
 //FORCAST
-#[derive(Deserialize)]
+#[derive(Deserialize, Debug)]
 pub struct Forecast {
     latitude: f64,
     longitude: f64,
@@ -62,13 +62,13 @@ pub struct Forecast {
     hourly_units: HourlyTempUnit,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Debug)]
 pub struct HourlyTemp {
     time: Vec<String>,
     temperature_2m: Vec<f64>,
 }
 
-#[derive(Deserialize)]
+#[derive(Deserialize, Debug)]
 pub struct HourlyTempUnit {
     temperature_2m: String,
 }

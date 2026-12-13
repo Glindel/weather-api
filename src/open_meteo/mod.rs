@@ -4,7 +4,7 @@ use std::error::Error;
 
 pub mod models;
 
-pub async fn geocode(client: Client, city: String) -> Result<(f64, f64), Box<dyn Error>> {
+pub async fn geocode(client: &Client, city: String) -> Result<(f64, f64), Box<dyn Error>> {
     let response: GeocodingResponse = client
         .get(format!("https://geocoding-api.open-meteo.com/v1/search?name={city}&count=1&language=en&format=json"))
         .send()
@@ -21,7 +21,7 @@ pub async fn geocode(client: Client, city: String) -> Result<(f64, f64), Box<dyn
 }
 
 pub async fn current_weather(
-    client: Client,
+    client: &Client,
     lat: f64,
     lon: f64,
 ) -> Result<Forecast, Box<dyn Error>> {

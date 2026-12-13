@@ -11,4 +11,8 @@ impl AppState {
             client: Client::new(),
         }
     }
+
+    pub fn client(&self) -> Client {
+        self.client.clone()
+    }
 }
