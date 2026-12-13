@@ -5,6 +5,7 @@ use tokio::net::TcpListener;
 pub mod open_meteo;
 pub mod routes;
 pub mod state;
+pub mod error;
 
 #[tokio::main]
 async fn main() {

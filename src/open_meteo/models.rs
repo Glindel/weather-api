@@ -1,10 +1,14 @@
+
 use serde::Deserialize;
 use std::error::Error;
 use std::fmt::Display;
 
 #[derive(Deserialize)]
 pub struct GeocodingResponse {
+    #[serde(default)]
     results: Vec<Geocoding>,
+    error: Option<bool>,
+    reason: Option<String>
 }
 
 impl GeocodingResponse {
@@ -23,18 +27,27 @@ pub struct Geocoding {
     elevation: f64,
     feature_code: String,
     country_code: String,
+    #[serde(default)]
     admin1_id: i64,
+    #[serde(default)]
     admin2_id: i64,
+    #[serde(default)]
     admin3_id: i64,
+    #[serde(default)]
     admin4_id: i64,
     timezone: String,
     population: i64,
+    #[serde(default)]
     postcodes: Vec<String>,
     country_id: i64,
     country: String,
+    #[serde(default)]
     admin1: String,
+    #[serde(default)]
     admin2: String,
+    #[serde(default)]
     admin3: String,
+    #[serde(default)]
     admin4: String,
 }
 

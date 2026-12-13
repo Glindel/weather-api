@@ -31,8 +31,8 @@ Il est lu automatiquement au début de chaque session travaillant ici.
 
 1. [x] Serveur axum + GET /health → "OK" (validé en curl : 200 / 404 / 405)
 2. [x] GET /weather/{city} hardcodé (path parameter `{city}` + extracteur Path) (build OK, validé en curl)
-3. [ ] Client Open-Meteo (reqwest + serde) : géocodage ville + météo actuelle ← en cours
-4. [ ] Gestion d'erreurs : 404 ville inconnue, 502 API tierce down
+3. [x] Client Open-Meteo (reqwest + serde) : géocodage ville + météo actuelle ← en cours
+4. [x] Gestion d'erreurs : 404 ville inconnue, 502 API tierce down
 5. [ ] Cache moka TTL 12 h, puis support Redis
 6. [ ] Rate limiting (tower_governor)
 7. [ ] Tests manuels curl + README
