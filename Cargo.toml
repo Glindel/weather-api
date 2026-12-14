@@ -10,3 +10,4 @@ reqwest = { version = "0.13.5", features = ["json", "query"] }
 serde = { version = "1.0.229", features = ["derive"] }
 tokio = { version = "1", features = ["full"] }
 moka = { version = "0.12", features = ["future"] }
+tower_governor = "0.8"

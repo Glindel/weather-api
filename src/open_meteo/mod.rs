@@ -1,6 +1,6 @@
 use crate::open_meteo::models::{Forecast, GeocodingResponse};
 use crate::error::AppError;
-use reqwest::{Client, RequestBuilder};
+use reqwest::{Client};
 
 pub mod models;
 

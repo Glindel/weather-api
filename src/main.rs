@@ -1,7 +1,6 @@
 use crate::routes::router;
 use crate::state::AppState;
 use tokio::net::TcpListener;
-
 pub mod open_meteo;
 pub mod routes;
 pub mod state;
@@ -9,6 +8,7 @@ pub mod error;
 
 #[tokio::main]
 async fn main() {
+
     let state = AppState::new();
     let app = router(state);
 
