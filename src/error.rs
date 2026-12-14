@@ -31,7 +31,7 @@ impl Display for AppError {
 impl Error for AppError {}
 
 impl From<reqwest::Error> for AppError {
-    fn from(value: reqwest::Error) -> Self {
+    fn from(_value: reqwest::Error) -> Self {
         AppError::tiersAPIDown
     }
 }

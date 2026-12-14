@@ -62,7 +62,7 @@ impl Geocoding {
 }
 
 //FORCAST
-#[derive(Deserialize, Debug)]
+#[derive(Deserialize, Debug, Clone)]
 pub struct Forecast {
     latitude: f64,
     longitude: f64,
@@ -75,13 +75,13 @@ pub struct Forecast {
     hourly_units: HourlyTempUnit,
 }
 
-#[derive(Deserialize, Debug)]
+#[derive(Deserialize, Debug, Clone)]
 pub struct HourlyTemp {
     time: Vec<String>,
     temperature_2m: Vec<f64>,
 }
 
-#[derive(Deserialize, Debug)]
+#[derive(Deserialize, Debug, Clone)]
 pub struct HourlyTempUnit {
     temperature_2m: String,
 }

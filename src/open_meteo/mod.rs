@@ -4,7 +4,7 @@ use reqwest::{Client, RequestBuilder};
 
 pub mod models;
 
-pub async fn geocode(client: &Client, city: String) -> Result<(f64, f64), AppError> {
+pub async fn geocode(client: &Client, city: &String) -> Result<(f64, f64), AppError> {
     let response: GeocodingResponse = client
         .get(format!("https://geocoding-api.open-meteo.com/v1/search"))
         .query(&[("name", city.as_str()), ("count","1"), ("language","en"), ("format", "json")])
